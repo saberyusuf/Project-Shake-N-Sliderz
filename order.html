@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta charset="utf-8">
+
+        <title>Order Menu</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1>Shake N' Sliderz<sup>&reg;</sup></h1>
+        <br>
+        <p class="mainLinks">
+        <a href="index.html">HOME</a>
+        <a href="order.html">ORDER</a>
+        <a href="careers.html">CAREERS</a>
+        </p>
+        <br>
+        <h2 id="order">Order Here</h2>
+        <br>
+        <h3 id="famous">World Famous Deliciousness at Your Fingertips...<br><br>
+        <p>Order below with your choice for takeout or dining in!*</p></h3>
+        <form id="orderForm">
+        <table id="orderTable">
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Variation</th>
+                <th>Quantity (#)</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Z Slider</td>
+                <td rowspan="2">$14.99</td>
+                <td>with Cheese</td>
+                <td><input type="text" id="burgchz1" placeholder="Enter Quantity"></td>
+            </tr>
+            <tr>
+                <td>without Cheese</td>
+                <td><input type="text" id="burgchz0" placeholder="Enter Quantity"></td>
+            </tr>
+            <tr>
+                <td>Z Fries</td>
+                <td>
+                    <b>Small:</b> $4.99
+                    <br>
+                    <b>Medium:</b> $5.99
+                    <br>
+                    <b>Large:</b> $7.50
+                </td>
+                <td>
+                    <select id="friesSize">
+                       <option>Small</option>
+                       <option>Medium</option>
+                       <option>Large</option>
+                    </select>
+                </td>
+                <td><input type="text" id="fries" placeholder="Enter Quantity"></td>
+            </tr>
+            <tr>
+                <td>Z Poutine</td>
+                <td>
+                    <b>Small:</b> $8.99
+                    <br>
+                    <b>Large:</b> $11.99
+                </td>
+                <td>
+                    <select id="poutineSize">
+                        <option>Small</option>
+                        <option>Large</option>
+                    </select>
+                </td>
+                <td><input type="text" id="poutine" placeholder="Enter Quantity"></td>
+            </tr>
+            <tr>
+                <td>Z Shake</td>
+                <td>$5.00 (Sale!)</td>
+                <td>
+                    <select id="shakevar">
+                        <option>Strawberry</option>
+                        <option>Chocolate</option>
+                        <option>Vanilla</option>
+                        <option>Z Swirl</option>
+                    </select>
+                </td>
+                <td><input type="text" id="shake" placeholder="Enter Quantity"></td>
+            </tr>
+            <tr>
+                <td>Z Pop</td>
+                <td>$3.99</td>
+                <td>
+                    <select id="popvar">
+                        <option>Cola</option>
+                        <option>Spritz</option>
+                        <option>Dr. Fresh</option>
+                        <option>Ice Z</option>
+                    </select>
+                </td>
+                <td><input type="text" id="pop" placeholder="Enter Quantity"></td>
+            </tr>
+        </table>
+        <p id="disclaim2">*<i>Each order submission processes one batch/set at a time. <br> 
+            Please select one variation per menu item per order. <br>
+            To order an additional variation of an item, kindly submit a separate order batch. <br>
+            Thank you!</i><br><br><br>Where would you like to eat?</p>
+        <label for="dineIn">Dine-In</label>
+        <input type="radio" name="where" id="dineIn" checked>
+        <label for="takeOut">Takeout</label>
+        <input type="radio" name="where" id="takeOut">
+        </form>
+        <br>
+        <!-- Order summary: ... <br> Order total: $XX.XX -->
+        <p id="total"></p>
+        <br>
+        <button onclick="calculate()">Check Total</button>
+        <br>
+        <br>
+        <button type="reset" form="orderForm">Order</button>
+        <button type="reset" form="orderForm">Reset</button>
+        <br>
+        <br>
+        <p class="fn">Shake N' Sliderz&reg;. All rights reserved. Halal Certified.</p>
+        <script src="java.js"></script>
+    </body>
+
+</html>
